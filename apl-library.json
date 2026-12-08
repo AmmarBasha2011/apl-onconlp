@@ -1,0 +1,20 @@
+{
+  "name": "onconlp",
+  "package": "onconlp",
+  "version": "1.0.0",
+  "title": "مكتبة onconlp — مكتبة onconlp للغة APL للغة APL",
+  "description": "مكتبة onconlp للغة APL. كلمات عربية للغة APL تلف حزمة onconlp.",
+  "entry": "onconlp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "onconlp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "onconlp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-onconlp"
+}
