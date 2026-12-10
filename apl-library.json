@@ -3,7 +3,7 @@
  "package": "onconlp",
  "version": "1.0.0",
  "title": "مكتبة onconlp للغة APL",
- "description": "مكتبة onconlp للغة APL. كلمات عربية للغة APL تلف حزمة onconlp.",
+ "description": "معالجة نصوص الأورام بأسماء عربية: المفردات الطبية وتصنيف المراحل.",
  "entry": "onconlp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
